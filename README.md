@@ -25,7 +25,4 @@
 # change the settings below to alter the sound as desired
 # paste file path of desired input .wav file into input_file variable, or leave it as "None" to use built-in test tone
 
-import numpy as np
-import soundfile as sf
-
 # also included is the output of the code when the built in test sound is used, as well as a before and after example of the effect being applied to a synare-like synth crash.
