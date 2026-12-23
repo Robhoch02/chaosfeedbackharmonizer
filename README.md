@@ -27,3 +27,5 @@
 
 import numpy as np
 import soundfile as sf
+
+# also included is the output of the code when the built in test sound is used, as well as a before and after example of the effect being applied to a synare-like synth crash.
